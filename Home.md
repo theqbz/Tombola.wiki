@@ -4,9 +4,9 @@ Online tombola szervező és lebonyolító rendszer
 > Csoportfeladat Projektmunka 1. (GKNB_INTM004) tárgyból.<br/>Készítik: Borsodi Zoltán (B7PK8Z), Eszenyi Ákos Zsolt (OJY3FB), Tenk Norbert (DZYKCM)<br/>mérnökinformatika BSC, Széchenyi István Egyetem
 
 # TARTALOM
-1. [A feladat eredeti kiírása](https://github.com/theqbz/Tombola/wiki/Home/_edit#a-feladat-eredeti-ki%C3%ADr%C3%A1sa)
-1. [Mit tud?](https://github.com/theqbz/Tombola/wiki/Home/_edit#mit-tud)
-1. [Hogyan működik?](https://github.com/theqbz/Tombola/wiki/Home/_edit#2-hogyan-m%C5%B1k%C3%B6dik)
+1. [A feladat eredeti kiírása](#a-feladat-eredeti-ki%C3%ADr%C3%A1sa)
+1. [Mit tud?](#mit-tud)
+1. [Hogyan működik?](#2-hogyan-m%C5%B1k%C3%B6dik)
 
 # A feladat eredeti kiírása
 Tombolasorsolás szervező webalkalmazás készítése. A szervezők tudjanak sorsolást hirdetni, nyereményeket hozzárendelni, tombolákat kiosztani a résztvevőknek, nyerteseket sorsolni, átadás állapotát adminisztrálni, stb. A résztvevők lássák, hogy mennyi tombolájuk van, összesen hány tombola vesz részt a sorsoláson, kapjanak értesítést a nyereményükről, stb. További követelmények félév közben, iteratív fejlesztési folyamat során.
