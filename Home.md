@@ -1,18 +1,22 @@
-# TICKETTO
-Online tombola szervező és lebonyolító rendszer
+# Ticketto.hu
+###### Tombolajáték szervező és lebonyolító platform
 
-> Csoportfeladat Projektmunka 1. (GKNB_INTM004) tárgyból.<br/>Készítik: Borsodi Zoltán (B7PK8Z), Eszenyi Ákos Zsolt (OJY3FB), Tenk Norbert (DZYKCM)<br/>mérnökinformatika BSC, Széchenyi István Egyetem
+> Csoportfeladat Projektmunka 1. (GKNB_INTM004) tárgyból.<br/>
+Készítik: Borsodi Zoltán, Eszenyi Ákos Zsolt, Tenk Norbert
+<br/>mérnökinformatika BSC, Széchenyi István Egyetem
 
-# TARTALOM
+## Tartalom
 1. [A feladat eredeti kiírása](#a-feladat-eredeti-ki%C3%ADr%C3%A1sa)
 1. [Mit tud?](#mit-tud)
 1. [Hogyan működik?](#2-hogyan-m%C5%B1k%C3%B6dik)
 
+
+
 # A feladat eredeti kiírása
-Tombolasorsolás szervező webalkalmazás készítése. A szervezők tudjanak sorsolást hirdetni, nyereményeket hozzárendelni, tombolákat kiosztani a résztvevőknek, nyerteseket sorsolni, átadás állapotát adminisztrálni, stb. A résztvevők lássák, hogy mennyi tombolájuk van, összesen hány tombola vesz részt a sorsoláson, kapjanak értesítést a nyereményükről, stb. További követelmények félév közben, iteratív fejlesztési folyamat során.
+Tombolasorsolás szervező webalkalmazás készítése. A szervezők tudjanak sorsolást hirdetni, nyereményeket hozzárendelni, tombolákat kiosztani a résztvevőknek, nyerteseket sorsolni, átadás állapotát adminisztrálni, stb. A résztvevők lássák, hogy mennyi tombolájuk van, összesen hány tombola vesz részt a sorsoláson, kapjanak értesítést a nyereményükről, stb.
 
 # Mit tud?
-Az alkalmazás egy általánosan felhasználható tombolajáték-szervező és lebonyolító platform, ahol a játék *szervezői* létre tudnak hozni *tombolasorsolási alkalmakat*, amelyekre a *játékosok* benevezhetnek. A motor lebonyolítja a sorsolást, értesíti a nyerteseket és többek között figyelmezteti a szervezőket az esetleges teendőikre. (Pl. regisztrálni, hogy átvették-e a nyereményt.)
+A **Ticketto** egy általánosan felhasználható tombolajáték-szervező és lebonyolító platform, ahol a játék *szervezői* létre tudnak hozni *tombolasorsolási alkalmakat*, amelyekre a *játékosok* benevezhetnek. A *sorsolás* automatikusan, a játék beállításainak megfelelő időpontban történik. A platform teljes funkcionalitásának eléréséhez regisztrálni kell, de játékosként - minimális funkcionalitással - használható regisztráció nélkül, csupán e-mail cím megadásával is.
 
 A tombolát szervezhetik nonprofit céllal (pl. iskolák) vagy marketing céllal (cégek nyereményjáték lebonyolítására). Az *alkalmakra* a játékosok jelentkezhetnek vagy meghívhatja őket az *alkalom* a szervezője. Ezen kívül a játékosoknak lehetősége van a platformon a nyilvánosnak meghirdetett sorsolások között tallózni és azokon részt venni.
 
